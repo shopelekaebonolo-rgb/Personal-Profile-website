@@ -1,9 +1,27 @@
-h1{
-    text-align: center;
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
-h3{
-    text-decoration: underline;
+
+h1{
+    text-align: center;
+
+}
+
+
+.bs{
+     text-decoration: none;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(255, 115, 115);
+}
+header h1{
+    display: flex;
+}
+div{
+    color: rgb(30, 48, 80);
 }
 #Page{
     color: rgb(240,12,147);
@@ -17,13 +35,15 @@ h3{
 }
 nav {
     text-align: center;
-    
+ margin-left: 100px;
+ margin-right: 100px;
 }
 
 #int_3{
-    text-align: center;
-    font-size: 150%;
+    font-size: 500%;
+    
 }
+
 .highlight {
     color: rgb(255, 0, 119);
     background-color: aqua;
@@ -40,30 +60,28 @@ nav {
     
 }
 a {
-   background-color: rgb(253, 130, 130);
+  
    color: white;
    padding: 10px;
    text-decoration: none;
    display: inline-block;
-   border-radius: 5px;
-   margin: 1%;
+   margin-top: 8%;
+ 
+  
 
 }
-    h1{
-        text-decoration: underline;
-    }
+
 
  body {
     background-color: rgb(255,192,203);
     color: black;}
     h1{
- background-color: rgb(255,115,115);
     color: white;
     }
-    img {
+    .profile-pic {
         width: 399px;
         height: 399px;
-        border: 1px solid black;
+        border-radius: 100%;
        margin: auto;
     }
     .hobbies {
@@ -106,4 +124,41 @@ a:active {
     color: rgb(231, 231, 231);
     background-color: rgb(255,115,115);
     border-radius: 5px;
+}
+button{
+    color: white;
+    background-color: rgb(255,115,115);
+    border: none;
+    padding: 10px 40px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+    margin-top: 8%;
+    cursor: pointer;
+}
+
+.name{
+    color: rgb(255, 0, 119);
+}
+
+.icons {
+    font-size: 400%;
+    margin-left: 40%;
+}
+#tech{
+    color: rgb(255, 0, 119);
+}
+.title{
+    display: flex;
+    justify-content: center;
+    padding: auto;
+}
+.projects{
+     background-color: rgb(255,192,203);
+    width: 200px;
+    height: auto;
+    margin: 50px;
+    padding: 3px;
+   
 }
